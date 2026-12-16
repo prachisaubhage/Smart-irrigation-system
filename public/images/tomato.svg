@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <defs>
+    <linearGradient id="bg-tomato" x1="0" y1="0" x2="400" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f0fdf4"/>
+      <stop offset="100%" stop-color="#dcfce7"/>
+    </linearGradient>
+    <radialGradient id="glow-tomato" cx="200" cy="110" r="130" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fef08a" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#dcfce7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pot-tomato" x1="145" y1="205" x2="255" y2="275" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#d97757"/>
+      <stop offset="100%" stop-color="#9a3412"/>
+    </linearGradient>
+    <radialGradient id="fruit-red" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#fca5a5"/>
+      <stop offset="35%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg-tomato)"/>
+  <circle cx="200" cy="110" r="130" fill="url(#glow-tomato)"/>
+  <!-- Shadow -->
+  <ellipse cx="200" cy="274" rx="72" ry="12" fill="#14532d" fill-opacity="0.12"/>
+  <!-- Soil -->
+  <ellipse cx="200" cy="208" rx="58" ry="10" fill="#451a03"/>
+  <!-- Stems -->
+  <path d="M200 208 C198 165 196 125 202 72" stroke="#15803d" stroke-width="7" stroke-linecap="round"/>
+  <path d="M199 170 C172 152 148 148 132 130" stroke="#16a34a" stroke-width="5" stroke-linecap="round"/>
+  <path d="M200 142 C228 124 252 122 268 105" stroke="#16a34a" stroke-width="5" stroke-linecap="round"/>
+  <path d="M200 112 C175 95 154 90 140 76" stroke="#22c55e" stroke-width="4" stroke-linecap="round"/>
+  <!-- Foliage Leaves -->
+  <path d="M132 130 C112 122 104 104 118 96 C132 88 148 106 146 126 Z" fill="#16a34a"/>
+  <path d="M164 152 C142 154 128 140 138 128 C148 116 172 132 172 148 Z" fill="#22c55e"/>
+  <path d="M268 105 C288 98 296 80 282 72 C268 64 252 82 254 102 Z" fill="#15803d"/>
+  <path d="M236 126 C258 130 272 116 262 102 C252 88 228 104 228 122 Z" fill="#22c55e"/>
+  <path d="M202 72 C192 48 206 34 218 46 C230 58 214 78 202 78 Z" fill="#16a34a"/>
+  <path d="M140 76 C122 68 118 50 132 46 C146 42 156 60 150 74 Z" fill="#4ade80"/>
+  <path d="M220 165 C244 162 258 148 248 136 C238 124 216 142 216 158 Z" fill="#16a34a"/>
+  <!-- Ripe Tomatoes -->
+  <circle cx="155" cy="148" r="19" fill="url(#fruit-red)"/>
+  <path d="M150 130 L155 135 L160 130 M155 127 L155 135" stroke="#14532d" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="242" cy="136" r="21" fill="url(#fruit-red)"/>
+  <path d="M237 116 L242 121 L247 116 M242 113 L242 121" stroke="#14532d" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="182" cy="100" r="16" fill="url(#fruit-red)"/>
+  <path d="M178 85 L182 89 L186 85" stroke="#14532d" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="222" cy="92" r="14" fill="#f97316"/>
+  <!-- Pot -->
+  <path d="M144 208 L256 208 L242 272 C240 276 234 278 228 278 L172 278 C166 278 160 276 158 272 Z" fill="url(#pot-tomato)"/>
+  <rect x="136" y="198" width="128" height="16" rx="7" fill="#c2410c"/>
+  <rect x="142" y="201" width="116" height="4" rx="2" fill="#fb923c" fill-opacity="0.45"/>
+</svg>
