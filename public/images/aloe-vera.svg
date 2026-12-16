@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <defs>
+    <linearGradient id="bg-aloe" x1="0" y1="0" x2="400" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ecfdf5"/>
+      <stop offset="100%" stop-color="#d1fae5"/>
+    </linearGradient>
+    <linearGradient id="aloe-leaf-dark" x1="200" y1="50" x2="200" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="aloe-leaf-light" x1="200" y1="40" x2="200" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6ee7b7"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="pot-aloe" x1="145" y1="200" x2="255" y2="275" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg-aloe)"/>
+  <ellipse cx="200" cy="274" rx="70" ry="12" fill="#064e3b" fill-opacity="0.12"/>
+  <ellipse cx="200" cy="206" rx="58" ry="10" fill="#57534e"/>
+  <!-- Back Aloe Leaves -->
+  <path d="M185 206 C160 150 138 100 120 68 C145 92 172 135 198 206 Z" fill="url(#aloe-leaf-dark)"/>
+  <path d="M215 206 C240 150 262 100 280 68 C255 92 228 135 202 206 Z" fill="url(#aloe-leaf-dark)"/>
+  <path d="M172 206 C136 165 104 135 82 114 C116 125 152 155 186 206 Z" fill="#059669"/>
+  <path d="M228 206 C264 165 296 135 318 114 C284 125 248 155 214 206 Z" fill="#059669"/>
+  <!-- Center Tall Leaves -->
+  <path d="M186 208 C184 140 190 78 200 38 C210 78 216 140 214 208 Z" fill="url(#aloe-leaf-light)"/>
+  <path d="M176 208 C164 156 154 112 152 72 C170 105 186 152 194 208 Z" fill="#10b981"/>
+  <path d="M224 208 C236 156 246 112 248 72 C230 105 214 152 206 208 Z" fill="#10b981"/>
+  <!-- Subtle Leaf Speckles -->
+  <circle cx="198" cy="95" r="2" fill="#ecfdf5" fill-opacity="0.7"/>
+  <circle cx="204" cy="120" r="1.8" fill="#ecfdf5" fill-opacity="0.7"/>
+  <circle cx="168" cy="135" r="2" fill="#ecfdf5" fill-opacity="0.6"/>
+  <circle cx="232" cy="130" r="2" fill="#ecfdf5" fill-opacity="0.6"/>
+  <!-- Modern White Ceramic Pot -->
+  <path d="M144 206 L256 206 L242 272 C240 276 234 278 228 278 L172 278 C166 278 160 276 158 272 Z" fill="url(#pot-aloe)"/>
+  <rect x="138" y="198" width="124" height="14" rx="7" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+  <path d="M150 232 H250" stroke="#10b981" stroke-width="3" stroke-opacity="0.35"/>
+</svg>

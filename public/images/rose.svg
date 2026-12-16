@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <defs>
+    <linearGradient id="bg-rose" x1="0" y1="0" x2="400" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fff1f2"/>
+      <stop offset="60%" stop-color="#f0fdf4"/>
+      <stop offset="100%" stop-color="#dcfce7"/>
+    </linearGradient>
+    <linearGradient id="pot-rose" x1="145" y1="205" x2="255" y2="275" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#b45309"/>
+      <stop offset="100%" stop-color="#78350f"/>
+    </linearGradient>
+    <radialGradient id="petal-rose" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#fda4af"/>
+      <stop offset="50%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#9f1239"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg-rose)"/>
+  <ellipse cx="200" cy="274" rx="70" ry="12" fill="#14532d" fill-opacity="0.12"/>
+  <ellipse cx="200" cy="206" rx="58" ry="10" fill="#451a03"/>
+  <!-- Stems -->
+  <path d="M200 206 C198 160 200 122 200 84" stroke="#166534" stroke-width="6" stroke-linecap="round"/>
+  <path d="M200 162 C175 142 154 128 144 108" stroke="#15803d" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M200 148 C226 130 248 118 258 98" stroke="#15803d" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Rose Leaves -->
+  <ellipse cx="164" cy="158" rx="22" ry="11" transform="rotate(-28 164 158)" fill="#15803d"/>
+  <ellipse cx="236" cy="152" rx="22" ry="11" transform="rotate(28 236 152)" fill="#16a34a"/>
+  <ellipse cx="176" cy="118" rx="18" ry="9" transform="rotate(-22 176 118)" fill="#22c55e"/>
+  <ellipse cx="224" cy="114" rx="18" ry="9" transform="rotate(22 224 114)" fill="#15803d"/>
+  <!-- Rose Blooms -->
+  <!-- Center Bloom -->
+  <circle cx="200" cy="76" r="26" fill="url(#petal-rose)"/>
+  <path d="M185 74 C188 60 212 60 215 74 C215 86 185 86 185 74 Z" fill="#be123c"/>
+  <path d="M192 72 C194 64 206 64 208 72 C206 80 194 80 192 72 Z" fill="#fb7185"/>
+  <!-- Left Bloom -->
+  <circle cx="144" cy="102" r="20" fill="url(#petal-rose)"/>
+  <path d="M134 100 C136 90 152 90 154 100 C152 110 136 110 134 100 Z" fill="#be123c"/>
+  <circle cx="144" cy="99" r="5" fill="#fda4af"/>
+  <!-- Right Bloom -->
+  <circle cx="258" cy="94" r="19" fill="url(#petal-rose)"/>
+  <path d="M249 92 C251 83 265 83 267 92 C265 101 251 101 249 92 Z" fill="#be123c"/>
+  <circle cx="258" cy="91" r="5" fill="#fda4af"/>
+  <!-- Pot -->
+  <path d="M144 206 L256 206 L242 272 C240 276 234 278 228 278 L172 278 C166 278 160 276 158 272 Z" fill="url(#pot-rose)"/>
+  <rect x="136" y="198" width="128" height="15" rx="7" fill="#92400e"/>
+</svg>
